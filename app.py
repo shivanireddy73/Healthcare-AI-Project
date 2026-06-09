@@ -12,7 +12,7 @@ from azure.storage.blob import BlobServiceClient
 
 # Azure Connection
 
-connection_string = "YOUR_CONNECTION_STRING"
+connection_string = st.secrets["AZURE_CONNECTION_STRING"]
 
 blob_service_client = BlobServiceClient.from_connection_string(
     connection_string
