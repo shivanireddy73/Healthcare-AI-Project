@@ -12,7 +12,7 @@ from azure.storage.blob import BlobServiceClient
 
 # Azure Connection
 
-connection_string = "DefaultEndpointsProtocol=https;AccountName=healthcarestorage1;AccountKey=wkqH0ob2annknfSQHGkrE58tX6yUbMIPPjGah80088kmxnXxG+vU7e4gsZp4GrDK7/R7jmsz7+l1+ASt34cRFA==;EndpointSuffix=core.windows.net"
+connection_string = "YOUR_CONNECTION_STRING"
 
 blob_service_client = BlobServiceClient.from_connection_string(
     connection_string
